@@ -1,0 +1,31 @@
+{
+  "name": "chestnut-brook",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "lint": "eslint src tools tests",
+    "format": "prettier --write \"src/*.js\" src/ui.css tools tests eslint.config.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tests/browser.mjs",
+    "test:controls": "node tests/controls.mjs",
+    "test:ui": "node tests/ui.mjs",
+    "test:story": "node tests/journey.mjs",
+    "test:offline": "node tests/standalone.mjs",
+    "test:year": "node tests/year.mjs",
+    "design": "designmd lint DESIGN.md",
+    "check": "npm run design && npm run lint && npm run build && npm test && npm run test:browser && npm run test:controls && npm run test:ui && npm run test:story && npm run test:offline && npm run test:year"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@fontsource-variable/ibm-plex-sans": "5.3.1",
+    "@google/design.md": "0.5.0",
+    "esbuild": "0.27.3",
+    "eslint": "10.17.0",
+    "globals": "16.5.0",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3"
+  }
+}

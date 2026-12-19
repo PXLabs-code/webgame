@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eeefe9">
+<title>栗风农场</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<main id="game" aria-label="栗风农场">
+  <canvas id="scene" aria-label="农场地图，方向键或 WASD 移动，空格键互动，按 H 查看帮助" tabindex="0"></canvas>
+  <div id="hud"></div>
+  <div id="tips" role="status" aria-live="polite"></div>
+  <div id="tooltip" hidden></div>
+  <div id="fish" hidden></div>
+  <div id="touchpad" hidden><i></i></div>
+  <div id="celebrate"></div>
+</main>
+<dialog id="panel" aria-labelledby="panel-title"></dialog>
+<div id="loading"><span>栗风农场</span><small>正在整理菜园…</small></div>
+<input type="file" accept=".json,application/json" id="importer" hidden>
+<noscript>请在浏览器中启用 JavaScript 来运行游戏。</noscript>
+<script>/* SCRIPT */</script>
+<!-- RIGHTS -->
+</body>
+</html>
